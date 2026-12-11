@@ -1,0 +1,11 @@
+{
+	"id": "radioanyplanet",
+	"name": "Radio Any Planet",
+	"author": "Tristan",
+	"version": "0.1.0",
+	"description": "Space travel was invented, and now so are telephones. Press a hotkey (default H) while in range of a comm relay to hail any planet or station on the relay network and browse its comm directory - talk to station commanders, administrators and contacts, pick up missions and progress quests without flying there. Nothing can be physically handed over on a remote link. Configurable in-game via LunaLib (optional).",
+	"gameVersion": "0.98.5a-RC9",
+	"modPlugin": "rap.RAPModPlugin",
+	"jars": ["jars/RAP.jar"],
+	"utility": true
+}
